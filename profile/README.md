@@ -32,8 +32,6 @@
 | | Proyecto | ES | EN |
 |:-:|---|---|---|
 | 🇬🇧 | [**AppInglés**](https://github.com/maurus-org/APPINGLES) | Prepara el Cambridge C1 Advanced: práctica, simulacros y feedback con IA. | Cambridge C1 Advanced prep: practice, mock exams and AI feedback. |
-| 🛰️ | [**CCNA Lab**](https://github.com/maurus-org/CCNA) | App nativa en Rust para aprobar el CCNA 200-301, con labs de Packet Tracer. | Native Rust app to pass the CCNA 200-301, with Packet Tracer labs. |
-| 🌐 | [**APP-REDES**](https://github.com/maurus-org/app-redes) | Guía visual de redes para Android: OSI, fibra en 3D y simuladores, sin conexión. | Visual networking guide for Android: OSI, 3D fiber and simulators, offline. |
 
 ### `$ ./contribuir.sh` · contribute
 
