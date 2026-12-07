@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "💬 Preguntas y charla · Questions"
+    url: https://discord.gg/drtuRctMZ
+    about: "Para dudas y conversación, mejor en Discord · For questions, join our Discord"
+  - name: "🔒 Seguridad · Security"
+    url: https://github.com/maurus-org/.github/blob/main/SECURITY.md
+    about: "Reporta vulnerabilidades en privado · Report vulnerabilities privately"
